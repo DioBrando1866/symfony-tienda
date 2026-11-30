@@ -13,7 +13,6 @@ final class PageController extends AbstractController
     private $productsService;
     private $teamService;
 
-    // Añadimos ProductsService $productsService como parámetro
     public function __construct(TeamService $teamService, ProductsService $productsService)
     {
         $this->productsService = $productsService;
